@@ -2,7 +2,7 @@
 """Inject idempotent YAML frontmatter into every topic doc under knowledge/*/*.md."""
 import os, re, sys
 
-KB = "/Users/devrocketteam2/Downloads/active_projects/AI-Engineering-Kit/knowledge"
+KB = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "knowledge")
 
 def title_from_slug(slug):
     return " ".join(w.capitalize() for w in slug.split("-")) if slug else "Overview"

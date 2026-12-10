@@ -7,7 +7,7 @@ Format: `ACTION | file or query | why | what it told you`
 
 ## Protocol bootstrap
 
-READ | /Users/devrocketteam2/Downloads/active_projects/AI-Engineering-Kit/AGENTS.md | Instructed entrypoint; CLAUDE.md redirects here | Retrieval loop: grep `knowledge/INDEX.json` / `knowledge/SIGNALS.json` (never read them whole — ~310k/~260k tokens), filter `status: "ready"`, rank matches: repo/diff signal > `when_to_use` > topic/tags > title words; read the chosen doc in full; self-verify against the topic's `98`/`99`/`100` checklists; never cite a `status: draft` stub.
+READ | <repo>/AGENTS.md | Instructed entrypoint; CLAUDE.md redirects here | Retrieval loop: grep `knowledge/INDEX.json` / `knowledge/SIGNALS.json` (never read them whole — ~310k/~260k tokens), filter `status: "ready"`, rank matches: repo/diff signal > `when_to_use` > topic/tags > title words; read the chosen doc in full; self-verify against the topic's `98`/`99`/`100` checklists; never cite a `status: draft` stub.
 BASH | `ls knowledge/` + `wc -l INDEX.json SIGNALS.json` | Learn which topics exist before guessing paths | Topics include nextjs, prisma, kubernetes, aws, seo, react, workflows. INDEX.json 38.7k lines, SIGNALS.json 42.6k lines — one entry per line, so grep is the right access mode.
 
 ## T1 — Next.js 16 Server Action, rename product, immediate for the editor

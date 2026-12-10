@@ -155,3 +155,9 @@ document is `unverified`, `reviewed`, or `validated`; reviewed and validated
 claims require dated evidence and source provenance.
 
 Community feedback and contributions are welcome as the project evolves.
+
+---
+
+## License
+
+[MIT](LICENSE). You may use, copy, modify and redistribute the knowledge base and scripts, including commercially, as long as the copyright notice is kept.

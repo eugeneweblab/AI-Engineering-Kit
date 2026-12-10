@@ -2,7 +2,7 @@
 """Fix acronym casing in DRAFT titles (frontmatter + H1). Ready docs untouched."""
 import os, re
 
-KB = "/Users/devrocketteam2/Downloads/active_projects/AI-Engineering-Kit/knowledge"
+KB = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "knowledge")
 
 ACRONYMS = {w: w.upper() for w in (
     "api seo sql ssl tls http https jwt rbac dto cqrs ddd orm cli css html jsx tsx "
